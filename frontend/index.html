@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentiment Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Sentiment Analyzer</h1>
+    <p>Enter a review to predict whether its sentiment is positive or negative.</p>
+    <textarea id="review" maxlength="5000" placeholder="Write your review here..."></textarea>
+    <button id="predictBtn" onclick="predictSentiment()">Analyze sentiment</button>
+    <p id="loading" role="status"></p>
+    <section id="result" class="result hidden" aria-live="polite">
+      <h2 id="prediction"></h2>
+      <p>Confidence: <span id="confidence"></span></p>
+    </section>
+    <p id="error" class="error" role="alert"></p>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
